@@ -1,6 +1,12 @@
 # hcp-sim-minifcu-luigi
 
-Open hardware mini FCU (Flight Control Unit) panel for flight simulator home cockpits.
+Open hardware mini FCU (Flight Control Unit) panel for flight simulator home cockpits — **PFS-350**.
+
+Two character LCDs, six rotary encoders (HDG, SPD, ALT, VS, COM, NAV) and seven push buttons with LEDs (AP1, AP2, HDG_1, LOC, ATHR, EXPED, APPR), driven by two Arduino Nano boards.
+
+![PFS-350 mainboard, top side](parts/mainboard/img/mainboard_pfs350_top.png)
+
+Designed by **Luigi Parravicini**. Published by Daniele Salpietro.
 
 > **Status:** work in progress — no released version yet.
 
@@ -8,7 +14,9 @@ Open hardware mini FCU (Flight Control Unit) panel for flight simulator home coc
 
 | Part | Folder | Technologies | Revision | Qty |
 |---|---|---|---|---|
-| _(none yet — copy `parts/_template/`)_ | | | | |
+| PFS-350 mini FCU PCB | [parts/mainboard](parts/mainboard) | PCB | PFS-350 (2025) | 1 |
+
+New parts: copy `parts/_template/`.
 
 ## Repository layout
 
