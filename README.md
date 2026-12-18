@@ -4,9 +4,11 @@ Open hardware mini FCU (Flight Control Unit) panel for flight simulator home coc
 
 Two character LCDs, six rotary encoders (HDG, SPD, ALT, VS, COM, NAV) and seven push buttons with LEDs (AP1, AP2, HDG_1, LOC, ATHR, EXPED, APPR), driven by two Arduino Nano boards.
 
-![PFS-350 mainboard, top side](parts/mainboard/img/mainboard_pfs350_top.png)
+![PFS-350 mainboard, top side](parts/mainboard/img/mainboard_v0.5_top.png)
 
 Designed by **Luigi Parravicini**. Published by Daniele Salpietro.
+
+EasyEDA project on OSHWLab: <https://oshwlab.com/daniele.salpietro/project_khchzypd>
 
 > **Status:** work in progress — no released version yet.
 
@@ -14,7 +16,7 @@ Designed by **Luigi Parravicini**. Published by Daniele Salpietro.
 
 | Part | Folder | Technologies | Revision | Qty |
 |---|---|---|---|---|
-| PFS-350 mini FCU PCB | [parts/mainboard](parts/mainboard) | PCB | PFS-350 (2025) | 1 |
+| PFS-350 mini FCU PCB | [parts/mainboard](parts/mainboard) | PCB | v0.5 | 1 |
 
 New parts: copy `parts/_template/`.
 
